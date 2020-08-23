@@ -5,7 +5,6 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 2) Provide a simple to use way to start/stop PRU and send/receive messages through RPMSG framework, without the need to write to various sysfs interfaces
 
 ## Project Details
-<p align="center">
 <img src="https://github.com/VedantParanjape/simpPRU/workflows/.github/workflows/amd64.yml/badge.svg?branch=master">
 <img src="https://github.com/VedantParanjape/simpPRU/workflows/.github/workflows/arm32.yml/badge.svg?branch=master">
 <img src="https://img.shields.io/github/stars/VedantParanjape/simpPRU">
@@ -13,8 +12,6 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 <img src="https://img.shields.io/github/issues/VedantParanjape/simpPRU">
 <img src="https://img.shields.io/github/repo-size/VedantParanjape/simpPRU">
 <img src="https://img.shields.io/github/license/VedantParanjape/simpPRU">
-</p>
-
 
 * Name: Vedant Paranjape
 * Mentors: Abhishek Kumar, Pratim Ugale, Andrew Henderson  
