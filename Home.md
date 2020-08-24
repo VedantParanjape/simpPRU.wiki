@@ -22,3 +22,15 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 * Introductory Video: https://youtu.be/AXacKDdxSdY
 * Final Video: TBA
 
+## Table of contents
+* Brief overview of PRU-ICSS
+* What was the need for simpPRU ?
+* How does simpPRU simplify things ?
+* Implementation details of simpPRU
+* Building from source
+* Installation from compiler binaries
+* Work Summary
+* Things to be implemented in Future
+* Conclusion
+* Known Issues
+* Additional Details
