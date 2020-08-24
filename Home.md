@@ -23,17 +23,17 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 * Final Video: TBA
 
 ## Table of contents
-* Brief overview of PRU-ICSS
-* What was the need for simpPRU ?
-* How does simpPRU simplify things ?
-* Implementation details of simpPRU
-* Building from source
-* Installation from compiler binaries
-* Work Summary
-* Things to be implemented in Future
-* Conclusion
-* Known Issues
-* Additional Details
+* [Brief overview of PRU-ICSS](#brief-overview-of-pru-icss)
+* [What was the need for simpPRU ?](#what-was-the-need-for-simppru-)
+* [How does simpPRU simplify things ?](#how-does-simppru-simplify-things-)
+* [Implementation details of simpPRU](#implementation-details-of-simppru)
+* [Building from source](#building-from-source)
+* [Installation from compiler binaries](#installation-from-compiler-binaries)
+* [Work Summary](#work-summary)
+* [Things to be implemented in Future](#things-to-be-implemented-in-future)
+* [Conclusion](#conclusion)
+* [Known Issues](#known-issues)
+* [Notes](#notes)
 
 
 ## Brief overview of PRU-ICSS
@@ -46,4 +46,4 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 ## Things to be implemented in Future
 ## Conclusion
 ## Known Issues
-## Additional Details
+## Notes
