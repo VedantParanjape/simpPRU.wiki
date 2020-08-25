@@ -84,10 +84,56 @@ Download the latest debian package from: https://github.com/VedantParanjape/simp
 Download amd64 package for x86_64 systems and armhf package for arm32v7 systems
 
 ### Install
-`sudo dpkg -i simppru-<version_number>-amd64.deb`
-* replace `<version_number>` with the appropriate version of the downloaded package
+`sudo dpkg -i simppru-<version_number>-amd64.deb`   
+*replace `<version_number>` with the appropriate version of the downloaded package*
 
 ## Work Summary
+### **The following major features have been implemented by me:**
+* Commit logs for simppru: https://github.com/VedantParanjape/simpPRU/commits?author=VedantParanjape     
+* Commit logs for docker files: https://github.com/VedantParanjape/simppru-build-dockerfiles/commits?author=VedantParanjape      
+* Docker image for amd64 on dockerhub: https://hub.docker.com/repository/docker/simppru/amd64-build-image     
+* Docker image for arm32 on dockerhub: https://hub.docker.com/repository/docker/simppru/arm32-build-image
+
+#### simpPRU
+* simpPRU compiler supports statically typed variables.
+* It supports integer and boolean variables.
+* It has ability to assign variables during declaration.
+* Variables can be redeclared after declaration.
+* It supports if-else-elseif loop.
+* It supports while loop.
+* It supports range based for loop.
+* It supports arithmetic operators.
+* It supports comparison operators.
+* It supports logical operators.
+* It supports unary operators.
+* It supports functions, with return types int, bool and void.
+* It supports control statements like break and continue.
+* It fully supports expressions (arithmetic and logical).
+* It can load binary into /lib/firmware according to selected PRU.
+* It can autoset pin-mux using config-pin, by extracting the pins used in the code.
+* It autodetects Beagle Board model and manages the pin-mux settings, this doesn't work in BB AI.
+* Provides pin numbers as constant variables, like if P1_31 points to PRU R30 register bit 12, then one can use P1_31 and 12 interchangeably.
+
+#### simpPRU-console
+* simpPRU-console is a console GUI application, it can start/stop the PRU's, and also send/receive integers to the PRU using RPMSG, It displays the received messages in a serial monitor like fashion.
+* It autodetects Beagle Board model and accordingly updates the number of PRU's.
+
+#### CI/CD for simppru debian package     
+* Created docker files for building simppru for armhf and amd64 systems.
+* Setup CI/CD using Github actions, on every push/pull request simpPRU is built for arm32 and amd64 arch on github actions using docker images.
+* New debian packages are released upon sending a POST request to a web-hook. Clean docker images are pulled and generated debian package is pushed to github artifacts, after which a github action releases those packages. 
+### **Other than that, I also contributed to two open source tools that made this project possible**
+
+#### pru-gcc
+Commit logs: https://github.com/dinuxbg/gnuprumcu/commits?author=VedantParanjape
+* Added PRU I/O register definitions for AM572x processors.
+* Updated Register definitions of AM335x according to the Technical Reference Manual Revision 3.
+* Fixed minor mistakes in AM335x Register definitions.
+
+#### FTXUI
+Commit logs: https://github.com/ArthurSonzogni/FTXUI/commits?author=VedantParanjape
+* Added on_enter method to toggle component.
+* Added tests for OnEnter event in toggle component.
 ## Things to be implemented in Future
 ## Conclusion
 ## Known Issues
