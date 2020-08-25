@@ -29,7 +29,7 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 * [Implementation details of simpPRU](#implementation-details-of-simppru)
 * [Language reference](https://github.com/VedantParanjape/simpPRU/wiki/Language-Reference)
 * [Building from source](#building-from-source)
-* [Installation from compiler binaries](#installation-from-compiler-binaries)
+* [Installation from compiler binaries](#installation-from-debian-package)
 * [Work Summary](#work-summary)
 * [Things to be implemented in Future](#things-to-be-implemented-in-future)
 * [Conclusion](#conclusion)
@@ -78,7 +78,15 @@ make
 ### Build debian package
 `sudo make package`
 
-## Installation from compiler binaries
+## Installation from debian package
+### Download
+Download the latest debian package from: https://github.com/VedantParanjape/simpPRU/releases/latest
+Download amd64 package for x86_64 systems and armhf package for arm32v7 systems
+
+### Install
+`sudo dpkg -i simppru-<version_number>-amd64.deb`
+* replace `<version_number>` with the appropriate version of the downloaded package
+
 ## Work Summary
 ## Things to be implemented in Future
 ## Conclusion
