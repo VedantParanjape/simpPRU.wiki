@@ -31,6 +31,7 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 * [Language reference](https://github.com/VedantParanjape/simpPRU/wiki/Language-Reference)
 * [Building from source](#building-from-source)
 * [Installation from compiler binaries](#installation-from-debian-package)
+* [How to use simpPRU and simpPRU-console](https://github.com/VedantParanjape/simpPRU/wiki/Usage)
 * [Work Summary](#work-summary)
 * [Things to be implemented in Future](#things-to-be-implemented-in-future)
 * [Conclusion](#conclusion)
