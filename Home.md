@@ -141,7 +141,59 @@ Commit logs: https://github.com/dinuxbg/gnuprumcu/commits?author=VedantParanjape
 Commit logs: https://github.com/ArthurSonzogni/FTXUI/commits?author=VedantParanjape
 * Added on_enter method to toggle component.
 * Added tests for OnEnter event in toggle component.
+
 ## Things to be implemented in Future
+* [ ] Add support for using PWM using eCAP module.
+* [ ] Better error handler in bison parser.
+* [ ] Update grammar such that control statements (break/continue) can only be called inside loops.
+* [ ] Update grammar such that return statements can be called anywhere inside function definitions and not only at the end.
+* [ ] Add support for directly calling C code in simppru.
+* [ ] Add unit tests which run using pru-sim.
+
 ## Conclusion
+Best to my understanding all goals that were originally proposed have been completed, and several extra features have been implemented.
+I will continue to support this project in the future, take care of any bugs, issues and will continue implementing additional features whenever required.
+
+I have created a [to-do list](#things-to-be-implemented-in-future), which lists several features that will improve this project further and would be implemented in the future as time permits.
+
+It has been a really amazing experience for me. I have learnt so much in these 15 weeks, which will surely help me achieve my future goals in life. I would like to thank beagleboard.org and Google for giving me such an amazing opportunity. I would also like to thanks my mentors Abhishek, Pratim and Andrew for helping me out and supporting me through out the project, also all the other mentors and organization admin, namely Cathleen, Jason and Saketh who supported me throughout the period, and making sure that I received all the required hardware on time.
+
+Last but not the least, I would like to thank all my peers, namely Deepankar, Deepak and Niklas for helping me out with issues. On a ending note, if my words or actions hurt anyone, I am extremely sorry 😃.
+ 
 ## Known Issues
+* Control statements (break/continue) can be called inside any compound statement, so calling it inside if loop will throw a error while compiling the generated C code.
+* Return statements can only be called at the end of the function, i.e, it must be the last statement in the function declaration, other wise it won't register a return statement and either throw a error or exhibit undefined behaviour.
+
 ## Notes
+When we pass `-mmcu=am335x.pru0` to pru-gcc compiler, a macro is defined by the compiler which can be used in the code. Macro is `__AM335X_PRU0__`. It is set to `1` if `pru0` option is passed, and it is undefined if `pru1` option is used. It can be used as follows:
+
+```c
+#ifdef __AM335X_PRU0__
+    #define PRU_NUM 0 
+#else
+    #define PRU_NUM 1
+#endif
+```
+
+Refer: [https://github.com/dinuxbg/gnupru/issues/36](https://github.com/dinuxbg/gnupru/issues/36)
+
+#### Resources that helped a lot
+
+* [https://github.com/drifter1/compiler](https://github.com/drifter1/compiler)
+* [http://web.cs.ucla.edu/classes/spring08/cs259/llvm-2.2/docs/WritingAnLLVMBackend.html](http://web.cs.ucla.edu/classes/spring08/cs259/llvm-2.2/docs/WritingAnLLVMBackend.html)
+* [https://babel.ls.fi.upm.es/~pablo/Papers/Toys/C-compiler/intro.html](https://babel.ls.fi.upm.es/~pablo/Papers/Toys/C-compiler/intro.html)
+* [https://github.com/anthony-y/toy-compiler](https://github.com/anthony-y/toy-compiler)
+* [https://github.com/camilne/toy-compiler](https://github.com/camilne/toy-compiler)
+* [https://github.com/ehostunreach/toy](https://github.com/ehostunreach/toy)
+* [https://aquamentus.com/flex_bison.html](https://aquamentus.com/flex_bison.html)
+* [https://www.youtube.com/playlist?list=PLIrl0f9NJZy4oOOAVPU6MyRdFjJFGtceu](https://www.youtube.com/playlist?list=PLIrl0f9NJZy4oOOAVPU6MyRdFjJFGtceu)
+* [https://www.jonathanbeard.io/tutorials/FlexBisonC++](https://www.jonathanbeard.io/tutorials/FlexBisonC++)
+* [https://gnuu.org/2009/09/18/writing-your-own-toy-compiler/](https://gnuu.org/2009/09/18/writing-your-own-toy-compiler/)
+* [https://www.youtube.com/playlist?list=PLkB3phqR3X43IRqPT0t1iBfmT5bvn198Z](https://www.youtube.com/playlist?list=PLkB3phqR3X43IRqPT0t1iBfmT5bvn198Z)
+* [https://medium.com/@ilyarudyak/flex-tutorial-9ed34fd1ff28](https://medium.com/@ilyarudyak/flex-tutorial-9ed34fd1ff28)
+* [https://www.youtube.com/playlist?list=PLEbnTDJUr_IcPtUXFy2b1sGRPsLFMghhS](https://www.youtube.com/playlist?list=PLEbnTDJUr_IcPtUXFy2b1sGRPsLFMghhS)
+* [https://www.youtube.com/playlist?list=PLEbnTDJUr_IcPtUXFy2b1sGRPsLFMghhS](https://www.youtube.com/playlist?list=PLEbnTDJUr_IcPtUXFy2b1sGRPsLFMghhS)
+* [https://ruslanspivak.com/lsbasi-part7/](https://ruslanspivak.com/lsbasi-part7/)
+* [https://medium.com/basecs/leveling-up-ones-parsing-game-with-asts-d7a6fc2400ff](https://medium.com/basecs/leveling-up-ones-parsing-game-with-asts-d7a6fc2400ff)
+* [https://github.com/attractivechaos/klib](https://github.com/attractivechaos/klib)
+* [https://github.com/rxi/vec](https://github.com/rxi/vec)
