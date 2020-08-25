@@ -120,6 +120,7 @@ sudo dpkg -i simppru-<version_number>-amd64.deb
 * It can autoset pin-mux using config-pin, by extracting the pins used in the code.
 * It autodetects Beagle Board model and manages the pin-mux settings, this doesn't work in BB AI.
 * Provides pin numbers as constant variables, like if P1_31 points to PRU R30 register bit 12, then one can use P1_31 and 12 interchangeably.
+* It natively supports use of PRU-ICSS peripheral namely, GPO and GPI control using R30/R31, Delay function, IEP's hardware counter, and RPMSG API to communicate with ARM core.
 
 #### simpPRU-console
 * simpPRU-console is a console GUI application, it can start/stop the PRU's, and also send/receive integers to the PRU using RPMSG, It displays the received messages in a serial monitor like fashion.
