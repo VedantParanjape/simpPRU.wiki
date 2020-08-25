@@ -56,6 +56,28 @@ This problem was solved earlier by pruspeaks project, but it inflicts serious re
 ## How does simpPRU simplify things ?
 ## Implementation details of simpPRU
 ## Building from source
+### Dependencies
+* flex
+* bison
+* gcc
+* gcc-pru
+* cmake
+
+### Build
+```bash
+git clone https://github.com/VedantParanjape/simpPRU.git
+cd simpPRU
+mkdir build
+cd build
+cmake ..
+make 
+```
+### Install
+`sudo make install`
+
+### Build debian package
+`sudo make package`
+
 ## Installation from compiler binaries
 ## Work Summary
 ## Things to be implemented in Future
