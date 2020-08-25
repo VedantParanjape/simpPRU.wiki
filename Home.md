@@ -85,7 +85,7 @@ make
 
 ## Installation from debian package
 ### Download
-Download the latest debian package from: https://github.com/VedantParanjape/simpPRU/releases/latest
+Download the latest debian package from: https://github.com/VedantParanjape/simpPRU/releases/latest     
 Download amd64 package for x86_64 systems and armhf package for arm32v7 systems
 
 ### Install
