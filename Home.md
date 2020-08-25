@@ -15,7 +15,7 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 
 * Name: Vedant Paranjape
 * Mentors: Abhishek Kumar, Pratim Ugale, Andrew Henderson  
-* Organisation: BeagleBoard.org
+* Organization: BeagleBoard.org
 * Code: https://github.com/VedantParanjape/simpPRU
 * Project Page: https://summerofcode.withgoogle.com/projects/#4764906932404224
 * Progress log: <https://ve0x10.me/gsoc2020/>
@@ -40,7 +40,7 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 ## Brief overview of PRU-ICSS
 The PRU is a dual core micro-controller system present on the AM335x SoC which powers the BeagleBone. It is meant to be used for high speed jitter free IO control. Being independent from the linux scheduler and having direct access to the IO pins of the BeagleBone Black, the PRU is ideal for offloading IO intensive tasks.   
   
-It is a low-latency microcontroller subsystem, which provides real-time processing capability lacking in Linux. PRUs are part of the PRU-ICSS, “Industrial Communications SubSystem”. They are free from running on an operating system, and thus can be dedicated to a single function.    
+It is a low-latency micro-controller subsystem, which provides real-time processing capability lacking in Linux. PRUs are part of the PRU-ICSS, “Industrial Communications Subsystem”. They are free from running on an operating system, and thus can be dedicated to a single function.    
 
 ![](https://github.com/VedantParanjape/simpPRU/blob/master/assets/PRU_ICSS_block_diag.png)
 
@@ -103,9 +103,9 @@ sudo dpkg -i simppru-<version_number>-amd64.deb
 
 #### simpPRU
 * simpPRU compiler supports statically typed variables.
-* It supports integer and boolean variables.
+* It supports integer and Boolean variables.
 * It has ability to assign variables during declaration.
-* Variables can be redeclared after declaration.
+* Variables can be re-declared after declaration.
 * It supports if-else-elseif loop.
 * It supports while loop.
 * It supports range based for loop.
@@ -124,12 +124,12 @@ sudo dpkg -i simppru-<version_number>-amd64.deb
 
 #### simpPRU-console
 * simpPRU-console is a console GUI application, it can start/stop the PRU's, and also send/receive integers to the PRU using RPMSG, It displays the received messages in a serial monitor like fashion.
-* It autodetects Beagle Board model and accordingly updates the number of PRU's.
+* It auto detects Beagle Board model and accordingly updates the number of PRU's.
 
 #### CI/CD for simppru debian package     
 * Created docker files for building simppru for armhf and amd64 systems.
-* Setup CI/CD using Github actions, on every push/pull request simpPRU is built for arm32 and amd64 arch on github actions using docker images.
-* New debian packages are released upon sending a POST request to a web-hook. Clean docker images are pulled and generated debian package is pushed to github artifacts, after which a github action releases those packages. 
+* Setup CI/CD using GitHub actions, on every push/pull request simpPRU is built for arm32 and amd64 arch on GitHub actions using docker images.
+* New Debian packages are released upon sending a POST request to a web-hook. Clean docker images are pulled and generated Debian package is pushed to GitHub artifacts, after which a GitHub action releases those packages. 
 ### **Other than that, I also contributed to two open source tools that made this project possible**
 
 #### pru-gcc
@@ -157,7 +157,7 @@ I will continue to support this project in the future, take care of any bugs, is
 
 I have created a [to-do list](#things-to-be-implemented-in-future), which lists several features that will improve this project further and would be implemented in the future as time permits.
 
-It has been a really amazing experience for me. I have learnt so much in these 15 weeks, which will surely help me achieve my future goals in life. I would like to thank beagleboard.org and Google for giving me such an amazing opportunity. I would also like to thanks my mentors Abhishek, Pratim and Andrew for helping me out and supporting me through out the project, also all the other mentors and organization admin, namely Cathleen, Jason and Saketh who supported me throughout the period, and making sure that I received all the required hardware on time.
+It has been a really amazing experience for me. I have learned so much in these 15 weeks, which will surely help me achieve my future goals in life. I would like to thank beagleboard.org and Google for giving me such an amazing opportunity. I would also like to thanks my mentors Abhishek, Pratim and Andrew for helping me out and supporting me through out the project, also all the other mentors and organization admin, namely Cathleen, Jason and Saketh who supported me throughout the period, and making sure that I received all the required hardware on time.
 
 Last but not the least, I would like to thank all my peers, namely Deepankar, Deepak and Niklas for helping me out with issues. On a ending note, if my words or actions hurt anyone, I am extremely sorry 😃.
  
