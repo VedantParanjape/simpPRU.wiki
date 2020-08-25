@@ -52,7 +52,7 @@ The PRU-ICSS also has an interrupt controller, it does not support asynchronous 
 ## What was the need for simpPRU ?
 Programming the PRU is a uphill task for a beginner, since it involves several steps, writing the firmware for the PRU, writing a loader program. This can be a easy task for a experienced developer, but intimidating for a beginner. 
 
-This problem was solved earlier by pruspeaks project, but it inflicts serious restrictions on PRU, as PRU0 runs a bot speaks interpreter and PRU1 takes care of generating PWM signals. Already PRU has meagre resources, so emulating a VM on top PRU leaves very less room to use PRU for what it is meant, deterministic control and fast read writes. 
+This problem was solved earlier by pruspeaks project, but it inflicts serious restrictions on PRU, as PRU0 runs a bot speaks interpreter and PRU1 takes care of generating PWM signals. Already PRU has meagre resources, so emulating a VM on top of PRU leaves very less room to use PRU for what it is meant, deterministic control and fast read writes. 
 ## How does simpPRU simplify things ?
 ## Implementation details of simpPRU
 ## Building from source
