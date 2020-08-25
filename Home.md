@@ -54,7 +54,11 @@ The PRU-ICSS also has an interrupt controller, it does not support asynchronous 
 Programming the PRU is a uphill task for a beginner, since it involves several steps, writing the firmware for the PRU, writing a loader program. This can be a easy task for a experienced developer, but intimidating for a beginner. 
 
 This problem was solved earlier by pruspeaks project, but it inflicts serious restrictions on PRU, as PRU0 runs a bot speaks interpreter and PRU1 takes care of generating PWM signals. Already PRU has meagre resources, so emulating a VM on top of PRU leaves very less room to use PRU for what it is meant, deterministic control and fast read writes. 
+
 ## How does simpPRU simplify things ?
+simpPRU simplifies this process to a great extent. Since it has a syntax quite similar to python, it is easier to code in simpPRU. It emits code in C, which is then compiled into binary using pru-gcc. So, it is as good as writing code in PRU C in terms of efficiency and functionality and far less in complexity.
+
+Since, loading the firmware using sysfs class is a challenging and time consuming task, simppru helps in doing that by loading the firmware into /lib/firmware. Since, using sysfs classes to use RPROC and RPMSG is challenging, simppru-console takes care of it, and provides a intuitive and usable GUI to start/stop PRU and read/write to PRU using remoteproc.
 ## Implementation details of simpPRU
 ## Building from source
 ### Dependencies
@@ -85,7 +89,9 @@ Download the latest debian package from: https://github.com/VedantParanjape/simp
 Download amd64 package for x86_64 systems and armhf package for arm32v7 systems
 
 ### Install
-`sudo dpkg -i simppru-<version_number>-amd64.deb`   
+```bash
+sudo dpkg -i simppru-<version_number>-amd64.deb
+```   
 *replace `<version_number>` with the appropriate version of the downloaded package*
 
 ## Work Summary
