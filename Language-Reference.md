@@ -211,8 +211,7 @@ for : var in range_1:range_2 {
 
 * Here, for loop is a range based loop, value of integer variable `var` will vary from `range_1` to `range_2 - 1`. Value of `var` doesnot equal `range_2`. As of now range can't be reversed,i.e., `range_1 < range_2`
   
-!!! Note
-    **var** is a **integer**, and **range_1, range_2** can be **arithmetic expression, integer variable or integer constant**.
+> 📔 **var** is a **integer**, and **range_1, range_2** can be **arithmetic expression, integer variable or integer constant**.
 
 ### Examples
 
@@ -270,8 +269,7 @@ while : tag < 30 {
 
 ## Control statements
 
-!!! Warning
-    `break` and `continue` should only be used inside looping statements
+> ⚠️ `break` and `continue` should only be used inside looping statements
 
 ### break
 
@@ -318,8 +316,7 @@ for : j in 9:19 {
 
 A function is a group of statements that together perform a task. You can divide up your code into separate functions. How you divide up your code among different functions is up to you, but logically the division usually is such that each function performs a specific task. A function declaration tells the compiler about a function's name, return type, and parameters. A function definition provides the actual body of the function. 
 
-!!! warning
-    Function must be defined before calling it.
+> ⚠️ Function must be defined before calling it.
 
 #### Syntax
 
@@ -333,34 +330,31 @@ def <function_name> : <data_type> : <data_type> <param_name>, <data_type> <param
 }
 ```
 
-!!! Note
-    If return data type is void, then return statement is not needed, and if still it is added, it must be return nothing, i.e., something like this `return ;`
+> 📔 If return data type is void, then return statement is not needed, and if still it is added, it must be return nothing, i.e., something like this `return ;`
 
-!!! Warning
-    `return` can only be present in the body of the function only once, that too at the end of the function, not inside any compound statements.
+> ⚠️ `return` can only be present in the body of the function only once, that too at the end of the function, not inside any compound statements.
     
-!!! fail "Wrong"
-    * `return` inside a compound statement, this syntax is not allowed.
-    ```python
-    def test : int : int a {
-        if : a < 4 {
-            return a;
-        }
+> ❌ `return` inside a compound statement, this syntax is not allowed.
+```python
+def test : int : int a {
+    if : a < 4 {
+        return a;
     }
-    ```
+}
+```
 
-!!! done "Correct"
-    * `return` is not inside compound statments, It should be placed only at the end of function definition
-    ```python
-    def test : int : int a {
-        int gf := 8;
-        if : a < 4 {
-            gf := 4;
-        }
+> ✅ `return` is not inside compound statments, It should be placed only at the end of function definition
 
-        return gf;
+```python
+def test : int : int a {
+    int gf := 8;
+    if : a < 4 {
+        gf := 4;
     }
-    ```
+
+    return gf;
+}
+```
 
 
 #### Examples
