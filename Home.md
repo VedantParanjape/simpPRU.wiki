@@ -22,6 +22,7 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 * Introductory Video: https://youtu.be/AXacKDdxSdY
 * Final Video: TBA
 * Detailed Documentation: https://simppru.readthedocs.io/en/latest/
+* Youtube tutorials: https://www.youtube.com/playlist?list=PLRhOO37zLC4VVhPb72hZVG4sdvGkZnG4i
 
 ## Table of contents
 * [Brief overview of PRU-ICSS](#brief-overview-of-pru-icss)
