@@ -76,7 +76,7 @@ This is the simplest step. Given our grammar, we need to break down our input in
 This step basically reads from the input files, and generates tokens according to the regex exp specified in the flex file. The tokens are defined in [lexer.l](https://github.com/VedantParanjape/simpPRU/blob/master/src/lexer.l), and the actions that need to be taken after detecting a token is specified in this file itself. For example, if it finds, "int" in the input file, lexer will return a token say KW_INT to the parser.
 
 ### Parser
-This is the most challenging part. We need to parse the list of tokens that we received from lexical analyser, and evaluate these using language grammer to make sense of the tokens. The language grammer is defined in a bison file named [parser.y](https://github.com/VedantParanjape/simpPRU/blob/master/src/parser.y)
+This is the most challenging part. We need to parse the list of tokens that we received from lexical analyzer, and evaluate these using language grammar to make sense of the tokens. The language grammar is defined in a bison file named [parser.y](https://github.com/VedantParanjape/simpPRU/blob/master/src/parser.y).
 
 We use a GLR Parser, all tokens are stored in the symbol table, which is a hash table which stores values of the variables, with the variable name as the key, symbol table is defined in [symbol_table.c](https://github.com/VedantParanjape/simpPRU/blob/master/src/symbol_table.c).
 
