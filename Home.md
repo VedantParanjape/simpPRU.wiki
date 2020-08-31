@@ -20,7 +20,7 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 * Project Page: https://summerofcode.withgoogle.com/projects/#4764906932404224
 * Progress log: <https://ve0x10.me/gsoc2020/>
 * Introductory Video: https://youtu.be/AXacKDdxSdY
-* Final Video: TBA
+* Final Video: https://www.youtube.com/watch?v=MeRsCG6O_vw
 * Detailed Documentation: https://simppru.readthedocs.io/en/latest/
 * Youtube tutorials: https://www.youtube.com/playlist?list=PLRhOO37zLC4VVhPb72hZVG4sdvGkZnG4i
 
