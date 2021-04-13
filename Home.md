@@ -17,7 +17,7 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 * Mentors: Abhishek Kumar, Pratim Ugale, Andrew Henderson  
 * Organization: BeagleBoard.org
 * Code: https://github.com/VedantParanjape/simpPRU
-* Project Page: https://summerofcode.withgoogle.com/projects/#4764906932404224
+* Project Page: https://summerofcode.withgoogle.com/archive/2020/projects/6551712266977280/
 * Progress log: <https://ve0x10.me/gsoc2020/>
 * Introductory Video: https://youtu.be/AXacKDdxSdY
 * Final Video: https://www.youtube.com/watch?v=MeRsCG6O_vw
