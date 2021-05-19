@@ -18,7 +18,7 @@ This is Google Summer of Code 2020 project under beagleboard.org aimed at achiev
 * Organization: BeagleBoard.org
 * Code: https://github.com/VedantParanjape/simpPRU
 * Project Page: https://summerofcode.withgoogle.com/archive/2020/projects/6551712266977280/
-* Progress log: <https://ve0x10.me/gsoc2020/>
+* Progress log: <https://ve0x10.in/gsoc2020/>
 * Introductory Video: https://youtu.be/AXacKDdxSdY
 * Final Video: https://www.youtube.com/watch?v=MeRsCG6O_vw
 * Detailed Documentation: https://simppru.readthedocs.io/en/latest/
