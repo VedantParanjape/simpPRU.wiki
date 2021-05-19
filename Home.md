@@ -229,3 +229,4 @@ Refer: [https://github.com/dinuxbg/gnupru/issues/36](https://github.com/dinuxbg/
 * [https://medium.com/basecs/leveling-up-ones-parsing-game-with-asts-d7a6fc2400ff](https://medium.com/basecs/leveling-up-ones-parsing-game-with-asts-d7a6fc2400ff)
 * [https://github.com/attractivechaos/klib](https://github.com/attractivechaos/klib)
 * [https://github.com/rxi/vec](https://github.com/rxi/vec)
+* [https://steemit.com/utopian-io/@drifter1/writing-a-simple-compiler-on-my-own-generating-code-for-assignments-part-1](https://steemit.com/utopian-io/@drifter1/writing-a-simple-compiler-on-my-own-generating-code-for-assignments-part-1)
